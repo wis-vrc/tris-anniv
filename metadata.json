@@ -1,8 +1,17 @@
 {
   "gallery_title": "Tris Anniversary",
   "gallery_description": "VRChat Dynamic Gallery",
-  "last_updated": "2026-12-12 21:11:30",
+  "last_updated": "2026-12-13 01:25:56",
   "images": [
+    {
+      "file_hash": "9b604c26",
+      "date": "2026-12-13",
+      "title": "",
+      "description": "",
+      "category": "Main",
+      "tags": [],
+      "photographer": ""
+    },
     {
       "file_hash": "d285318c",
       "date": "2026-12-12",
@@ -71,7 +80,7 @@
       "date": "2026-12-12",
       "title": "",
       "description": "",
-      "category": "Corridor",
+      "category": "CorridorV",
       "tags": [],
       "photographer": ""
     },
@@ -142,6 +151,7 @@
   "categories": [
     "Uncategorized",
     "Main",
-    "Corridor"
+    "Corridor",
+    "CorridorV"
   ]
 }
